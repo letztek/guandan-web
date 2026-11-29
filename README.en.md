@@ -8,6 +8,12 @@ Choose Suzune, Sandy, or Amamiya as the partner across the table. Work together 
 
 ![Illustrated poster for Truce Day at the Crystal Pavilion. Suzune plays the seven of hearts as Sandy brings tea and Amamiya watches.](docs/images/truce-day-zh-hant.jpg)
 
+## Master Mode
+
+![Sandy smiles as she slides a card across the green table. Gold lettering on the left reads “Master Mode” in Chinese.](docs/images/sandy-master-mode.jpg)
+
+To face Sandy, play against her and set the opponents’ difficulty to Master. You can also pick her as your partner and set the partner difficulty separately. A Master player weighs each play, including a pass, using its own hand, the number of cards each player holds, and the cards already played.
+
 ## Basic rules
 
 - Four players form two teams, with partners seated across from each other. Each player gets 27 cards from two decks.
